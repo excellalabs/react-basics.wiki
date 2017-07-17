@@ -29,9 +29,3 @@ There is an important distinction inherent in using react and redux: components 
 * Are connected to the redux store using react-redux
 * Do not know anything about the data source​, besides through thunks
 ​* Are composed of components or other containers​
-
-### See more about:
-
-​Good folder structure
-Testing strategies
-Redux best practices​
