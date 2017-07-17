@@ -1,6 +1,6 @@
 ​​​​​For starting a new [react](https://facebook.github.io/react/)​​ project, you should begin by using [​​create-react-app](https://facebook.github.io/react/blog/2016/07/22/create-apps-with-no-configuration.html).  In addition to the dependencies the tool installs by default, you should include the following:
 
-​​* [redux](http://redux.js.org/)​ (manages application state)
+* [redux](http://redux.js.org/)​ (manages application state)
 * [react-redux](http://redux.js.org/docs/basics/UsageWithReact.html) (links application state with your components)
 * [redux-thunk​](https://github.com/gaearon/redux-thunk) (performs async tasks for managing state, i.e. ajax requests)
 *​ [normalizr​](https://github.com/paularmstrong/normalizr) (for normalizing your state so it is easier to manage in redux)​
