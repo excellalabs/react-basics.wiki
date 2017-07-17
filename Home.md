@@ -11,7 +11,7 @@
 
 ### Optional dependencies that are useful for development:
 
-​​* [redux-devtools](https://github.com/gaearon/redux-devtools) (lets you view your application state, send custom actions, rewind actions, etc.)
+* [redux-devtools](https://github.com/gaearon/redux-devtools) (lets you view your application state, send custom actions, rewind actions, etc.)
 * [react developer tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en)​ (chrome plugin for inspecting components in the browser)
 
 There is an important distinction inherent in using react and redux: components vs containers.
