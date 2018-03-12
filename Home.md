@@ -28,4 +28,4 @@ There is an important distinction inherent in using react and redux: components 
 * Are for reading or writing data to the redux store
 * Are connected to the redux store using react-redux
 * Do not know anything about the data source​, besides through thunks
-​* Are composed of components or other containers​
+* Are composed of components or other containers​
