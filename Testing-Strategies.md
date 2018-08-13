@@ -16,7 +16,7 @@ You should have a testing strategy for your components.  Some options are the fo
    * Construct actual instances of stateful components and use the public API to affect state -- use render() for creating snapshots
    * Test the private API (methods that should only be called internally to the component) using traditional unit tests
 1. Extractive testing
-​   * The only public API for your stateful components are their props
+   * The only public API for your stateful components are their props
    * Your private API is split out into a service that lives alongside the component -- all functions of the service must be pure
    * Deconstruct each component into smaller (stateless) peices which can be snapshot tested independently -- as much of your component as possible should be made stateless
    * Snapshot test each of the small stateless components as well as the main component through their props
